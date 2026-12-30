@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background-color: #edf2f7;
+  color: #233447;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.event-card {
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #cbd6e2;
+  border-radius: 12px;
+}
+
+.event-date {
+  color: #315b87;
+  font-weight: bold;
+}
+
+.service-card {
+  margin-top: 20px;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #cbd6e2;
+  border-radius: 12px;
+}
+
+h1, h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+p {
+  margin: 10px 0;
+}
+
+button {
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: 1px solid #23446a;
+  border-radius: 6px;
+  background-color: #315b87;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.service-option {
+  margin: 12px 0;
+  padding: 8px;
+  background-color: #f2f6fa;
+  border: 1px solid #dfe6ee;
+  border-radius: 5px;
+  display: block;
+}
+
+.program, .result {
+  margin-top: 16px;
+  padding: 12px;
+  border: 1px solid #cbd6e2;
+  background-color: #eff5fb;
+}
+
+.error {
+  color: #a52c2c;
+  margin-top: 12px;
+}
+
+.json-report {
+  margin: 12px 0 0;
+  padding: 10px;
+  border: 1px solid #cbd6e2;
+  background-color: #f7f9fc;
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
